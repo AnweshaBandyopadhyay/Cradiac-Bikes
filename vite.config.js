@@ -3,8 +3,9 @@ import react from '@vitejs/plugin-react'
 
 // https://vite.dev/config/
 export default defineConfig({
+  base: '/Cradiac-Bikes/',
   plugins: [react()],
-  server:{
+  server: {
     port: 3000,
-  }
+  },
 })
