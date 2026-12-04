@@ -5,10 +5,10 @@ import {
   RouterProvider
   } from 'react-router-dom';
 import React from 'react'
-import HomePage from './pages/HomePage';
+import HomePage from './pages/homePage';
 import BikeGroups from './pages/BikeGroups';
 import FeatureCollection from './pages/FeatureCollection';
-import Details from './pages/details';
+import Details from './pages/Details';
 import Listing from './pages/Listing';
 import MainLayouts from './layout/MainLayout';
 import Cart from "./pages/Cart";

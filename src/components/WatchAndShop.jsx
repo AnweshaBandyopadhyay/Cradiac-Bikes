@@ -2,10 +2,10 @@ import { Link } from 'react-router-dom';
 
 const WatchAndShop = () => {
   const videoCards = [
-    { id: 1, path: '/details/daily-slick', videoSrc: '/assets/video1.mp4' },
-    { id: 2, path: '/details/rapid-commute', videoSrc: '/assets/video2.mp4' },
-    { id: 3, path: '/details/velvet-ride', videoSrc: '/assets/video3.mp4' },
-    { id: 4, path: '/details/pace-trail-cx', videoSrc: '/assets/video4.mp4' },
+    { id: 1, path: '/details/daily-slick', videoSrc: '/Cradiac-Bikes/assets/video1.mp4' },
+    { id: 2, path: '/details/rapid-commute', videoSrc: '/Cradiac-Bikes/assets/video2.mp4' },
+    { id: 3, path: '/details/velvet-ride', videoSrc: '/Cradiac-Bikes/assets/video3.mp4' },
+    { id: 4, path: '/details/pace-trail-cx', videoSrc: '/Cradiac-Bikes/assets/video4.mp4' },
   ];
 
   return (
